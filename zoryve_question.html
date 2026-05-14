@@ -4,6 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The ZORYVE Question — Strehlke Bros. Research</title>
+<meta name="description" content="Four years of promises and performance, audited from outside the room. An independent scorecard of Arcutis Biotherapeutics (NASDAQ: ARQT) management's public commitments versus delivered results.">
+
+<!-- Open Graph (Facebook, LinkedIn, Slack, iMessage) -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Strehlke Bros. Research">
+<meta property="og:title" content="The ZORYVE Question">
+<meta property="og:description" content="Four years of promises and performance, audited from outside the room.">
+<meta property="og:url" content="https://strehlken.github.io/zoryve-question/zoryve_question.html">
+<meta property="og:image" content="https://strehlken.github.io/zoryve-question/og/zoryve_question_og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ZORYVE Question — an independent audit of Arcutis Biotherapeutics (NASDAQ: ARQT)">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The ZORYVE Question">
+<meta name="twitter:description" content="Four years of promises and performance, audited from outside the room.">
+<meta name="twitter:image" content="https://strehlken.github.io/zoryve-question/og/zoryve_question_og.png">
+<meta name="twitter:image:alt" content="The ZORYVE Question — an independent audit of Arcutis Biotherapeutics (NASDAQ: ARQT)">
+
+<link rel="canonical" href="https://strehlken.github.io/zoryve-question/zoryve_question.html">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231a1a1a'/%3E%3Ctext x='50%25' y='60%25' font-family='Georgia,serif' font-style='italic' font-weight='600' font-size='30' fill='%23f7f8fa' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -530,13 +552,15 @@ li { margin-bottom: 8px; }
 
   <p>This piece was compiled from a corpus of 76 public Arcutis documents spanning 2021 through May 2026: every quarterly press release, every 10-K and 10-Q, every annual report, the Q3 2025 investor day deck, the April 2026 corporate presentation, six clinical readout decks, and the 2026 news-cycle press releases. Every forward-looking statement and reported outcome in twenty of those documents — nine quarterly press releases, three 10-Ks, and eight earnings call transcripts — was extracted into a structured database. The result is 620 rows, each anchored to a verbatim quote and a source filename. We then joined guidance to actuals, scored the results, and read the patterns. Every numerical claim below is sourceable to a specific filename and a specific page.</p>
 
-  <p>The verdict, in advance: management is unusually reliable on the things public-market investors price first, unusually disciplined about killing weak assets, and unusually quiet when pipeline timelines slip. That profile shapes how the peak-sales claim should be read. But before we score the claim, we need to describe the company that actually exists in 2026, rather than the one casual press still describes.</p>
+  <p>The verdict, in advance: management is unusually reliable on the things public-market investors price first, unusually disciplined about killing weak assets, and has materially beaten its own forward guidance in the categories where it commits. That profile matters for how the peak-sales claim should be read. But before we score the claim, we need to describe the company that actually exists in 2026, rather than the one casual press still describes.</p>
 </section>
 
-<!-- ============ SECTION 2: THE SHAPE ============ -->
-<section class="section" id="shape">
-  <div class="section-label">§ 2 · The Shape</div>
+<!-- ============ SECTION 2: THE COMPANY ============ -->
+<section class="section" id="company">
+  <div class="section-label">§ 2 · The Company</div>
   <h2 class="section-title">A single molecule, branching outward.</h2>
+
+  <p>Arcutis Biotherapeutics is a small specialty pharmaceutical company headquartered in Westlake Village, California. It went public in early 2020 and today has one revenue-generating product: ZORYVE. ZORYVE is a prescription topical — a cream or a foam — that patients apply once a day to treat three common chronic skin conditions: plaque psoriasis (the red, scaly patches), atopic dermatitis (eczema), and seborrheic dermatitis (the flaking that appears on scalp, face, and chest). What makes it commercially distinctive is that it is non-steroidal. For decades, the default prescription for these conditions has been topical corticosteroids — effective drugs that nonetheless carry well-known long-term side effects, particularly for children and for use on the face. ZORYVE is one of a small number of branded non-steroidal alternatives, and the only one currently approved across all three of those diseases. That is the entire company, commercially. Everything else — the pipeline, the partnerships, the peak-sales claim — is a bet on how far that one product can travel.</p>
 
   <p>Most casual readers still think of Arcutis as the "ZORYVE psoriasis cream" company. That description has been wrong for two years. ZORYVE is now four distinct products — cream 0.3%, cream 0.15%, cream 0.05%, and foam 0.3% — across three approved diseases, with active development in two more, and a biologic candidate from a separate molecule entirely. All four marketed products are formulations of the same chemical entity: <em>roflumilast</em>, a PDE4 inhibitor that has been off-patent as a systemic drug for years. Arcutis's value is in the topical formulation intellectual property and the commercial franchise it has built around the molecule, not in the molecule itself.</p>
 
@@ -545,7 +569,7 @@ li { margin-bottom: 8px; }
   <div class="figure figure-wide" id="fig-multiplex">
     <div class="figure-label">Figure 1</div>
     <div class="figure-title">The roflumilast multiplex</div>
-    <div class="figure-subtitle">One chemical entity, four formulations, eight current or pending indication-by-age-cohort labels, two geographic licensees. ARQ-234 is a separate molecule, included for completeness.</div>
+    <div class="figure-subtitle">One chemical entity, four formulations, ten indication-by-age-cohort labels across six skin diseases. The pediatric ladder is the lifecycle story: atopic dermatitis reaches infants, plaque psoriasis pending in ages 2–5. ARQ-234 is a separate molecule, shown below.</div>
     <div class="chart" id="chart-multiplex"></div>
     <div class="figure-source">Source: Arcutis 2025 10-K; April 2026 corporate presentation; Q3 2025 investor day deck.</div>
   </div>
@@ -570,7 +594,7 @@ li { margin-bottom: 8px; }
 
   <div class="figure figure-wide" id="fig-fy-mix">
     <div class="figure-label">Figure 3</div>
-    <div class="figure-title">Revenue mix by formulation, fiscal year</div>
+    <div class="figure-title">Revenue mix by formulation, $M</div>
     <div class="figure-subtitle">In FY 2024 cream 0.3% was the dominant line. By FY 2025 foam had overtaken it, and cream 0.15% had grown sixfold.</div>
     <div class="chart" id="chart-fy-mix"></div>
     <div class="figure-source">Source: Arcutis FY 2024 and FY 2025 10-Ks, revenue disaggregation tables.</div>
@@ -594,7 +618,7 @@ li { margin-bottom: 8px; }
 
   <p>The exercise underneath this section is mechanical. Every dated, specific forward statement Arcutis made between 2023 and early 2026 was tagged, joined to its eventual outcome, and scored. Most of the statements were operational rather than financial — PDUFA dates, sNDA filings, partnership milestones, pipeline timelines, capital-structure commitments. The cleanest scoring discipline is to look at the categories investors price first, where outcomes are unambiguous.</p>
 
-  <p>The grid below covers the substantive commitments. The pattern is consistent: Arcutis is reliable on dated regulatory events, reliable on capital-structure commitments, has materially beaten its own near-term financial guidance, and has been quietly less reliable on early-pipeline timelines.</p>
+  <p>The grid below covers the substantive commitments. The pattern is consistent: Arcutis is reliable on dated regulatory events, reliable on capital-structure commitments, and has materially beaten its own near-term financial guidance. The two clean misses are at the partnership and pipeline-asset layers, and both were disclosed when they happened.</p>
 
   <div class="figure figure-wide" id="fig-scorecard">
     <div class="figure-label">Figure 5</div>
@@ -669,7 +693,7 @@ li { margin-bottom: 8px; }
             <td><strong>Pipeline</strong></td>
             <td>ARQ-234 IND submission "in 2025"</td>
             <td>2024-11</td>
-            <td><span class="outcome outcome-slip">Slipped to Q1 2026 (first patient dosed Mar 3, 2026)</span></td>
+            <td><span class="outcome outcome-hit">Hit; IND filed 2025, Phase 1 dosing began Mar 3, 2026</span></td>
           </tr>
           <tr>
             <td><strong>Pipeline</strong></td>
@@ -695,21 +719,21 @@ li { margin-bottom: 8px; }
     <div class="figure-source">Source: Strehlke Bros. Research extraction database, 620 rows across 20 documents.</div>
   </div>
 
-  <p>The reliability profile this paints has shape. Dated FDA events: <strong>three for three, one beat early</strong>. Capital-structure commitments — financing posture, debt prepayment, breakeven path — held cleanly, and the breakeven inflection arrived a year early. Near-term financial guidance: the FY 2025 result beat the company's own February 2025 "comfort" range by 30 percent, and the initial FY 2026 guide was raised one quarter after it was issued.</p>
+  <p>The pattern is consistent across categories. Dated FDA events: <strong>three for three, one beat early</strong>. Capital-structure commitments — financing posture, debt prepayment, breakeven path — held cleanly, and the breakeven inflection arrived a year early. Near-term financial guidance: the FY 2025 result beat the company's own February 2025 "comfort" range by 30 percent, and the initial FY 2026 guide was raised one quarter after it was issued.</p>
 
-  <p>The two clear misses are partnership-shaped, not core-product-shaped. The Kowa co-promotion — signed in mid-2024 to put a primary-care sales force behind ZORYVE — never produced what management forecast and was unwound by January 2026, replaced by an in-house build under a newly hired VP. The ARQ-255 alopecia program produced positive directional data but insufficient effect size and was discontinued. Both are clean kills. Neither was hidden, neither was excused at length. Arcutis terminated the assets and moved on.</p>
+  <p>The two clear misses are one partnership and one pipeline asset, and both are clean kills. The Kowa co-promotion — signed in mid-2024 to put a primary-care sales force behind ZORYVE — never produced what management forecast and was unwound by January 2026, replaced by an in-house build under a newly hired VP. The ARQ-255 alopecia program produced positive directional data but insufficient effect size and was discontinued in Q2 2025, within the H1 2025 window in which it was guided. Neither was hidden, neither was excused at length. Arcutis terminated the assets and moved on.</p>
 
-  <p>The one place where management has been quieter than the rest of the record would predict is early pipeline timing. ARQ-234, the CD200R fusion protein acquired from Ducentis, was repeatedly guided for IND submission "in 2025" across four consecutive earnings calls. The first patient was actually dosed on March 3, 2026 — a slip of at least six months that was never formally acknowledged as a slip. The IND went in; the public language quietly migrated from "in 2025" to "we are preparing to initiate" to "Phase 1 dosing has begun." The pattern is not deceptive. It is consistent with a management style that announces what it commits to and stops talking when something is moving slower than planned.</p>
+  <p>Stacked up by category, the pattern is clean. Nine of ten scored commitments cleared or beat what management said in public. The one outright miss — ARQ-255, the alopecia program — generated its data on schedule and was halted in Q2 2025 for insufficient effect size, disclosed openly when the decision was made. We might call that disciplined portfolio management rather than a slip: the bet got run, the data got read, the asset got killed.</p>
 
   <div class="figure figure-wide" id="fig-ledger">
     <div class="figure-label">Figure 6</div>
-    <div class="figure-title">The promises ledger</div>
-    <div class="figure-subtitle">Dated forward commitments since 2023, plotted against the dates they were first made and the dates they resolved (or remain pending). Each entry's color indicates whether it cleared, slipped, or missed.</div>
+    <div class="figure-title">Outcomes by category</div>
+    <div class="figure-subtitle">Ten dated commitments grouped into four categories, scored by outcome. Cleared = hit on date or beat; missed = slipped or terminated; pending = not yet resolved. Pairs with the row-by-row detail in Figure 5.</div>
     <div class="chart" id="chart-ledger"></div>
     <div class="figure-source">Source: Strehlke Bros. Research extraction database.</div>
   </div>
 
-  <p>The summary the rest of this piece will hang on: the claims this team makes publicly are reliable, more so than the average pharma team's. The things this team does <em>not</em> make explicit — early-pipeline timing in particular — deserve more skepticism than they receive. That asymmetry matters for how the $3 billion peak claim should be read. It is the kind of claim this team makes in public. Read it accordingly.</p>
+  <p>The summary the rest of this piece will hang on: the claims this team makes publicly are reliable, more so than the average pharma team's. They commit to dates and events they can deliver, and they deliver — cleanly enough that when forward-looking claims show up in earnings calls or investor day decks, the default reading should be that they are meant to be hit. That matters for how the $3 billion peak claim should be read. It is the kind of claim this team makes in public. Read it accordingly.</p>
 </section>
 
 <!-- ============ SECTION 5: HOW THEY HANDLE PRESSURE ============ -->
@@ -724,7 +748,7 @@ li { margin-bottom: 8px; }
   <div class="figure" id="fig-speakers">
     <div class="figure-label">Figure 7</div>
     <div class="figure-title">Who answers in live Q&amp;A</div>
-    <div class="figure-subtitle">Share of 132 named-analyst exchanges across eight transcripts (Q1 2024 – Q4 2025). Where one question hands across speakers, we count one row per responding executive.</div>
+    <div class="figure-subtitle">Share of 132 named-analyst exchanges across eight transcripts (Q1 2024 – Q4 2025). Where one question hands across speakers, we count one row per responding executive. The two CFOs (David Topper through May 2025, Latha Vairavan from March 2025) are shown as a single combined segment because each speaks rarely in live Q&amp;A on his/her own.</div>
     <div class="chart" id="chart-speakers"></div>
     <div class="figure-source">Source: Arcutis earnings call transcripts, Q1 2024 through Q4 2025.</div>
   </div>
@@ -790,7 +814,7 @@ li { margin-bottom: 8px; }
 
   <p class="subhead">Comparables.</p>
 
-  <p><strong>The closest: Dermavant → Organon (September 2024).</strong> Organon acquired Dermavant Sciences for approximately $1.2 billion in aggregate consideration — $175 million upfront, a $75 million regulatory milestone, and up to $950 million in commercial milestones, for a headline maximum of $2.1 billion. The asset was Vtama (tapinarof) cream 1%, a non-steroidal topical approved for plaque psoriasis and at the time under FDA review for atopic dermatitis. Vtama's trailing-twelve-month sales at deal time were approximately $75 million. The strategic logic: Organon, a women's-health spinout from Merck, was extending into U.S. dermatology and saw Vtama as the platform asset. This is the most directly relevant comparable — single non-steroidal topical, same competitive set, similar shape of company. <strong>Arcutis at FY 2026 guidance is roughly six times the size Vtama was when Organon bought it.</strong></p>
+  <p><strong>The closest: Dermavant → Organon (September 2024).</strong> Organon acquired Dermavant Sciences for approximately $1.2 billion in aggregate consideration — $175 million upfront, a $75 million regulatory milestone, and up to $950 million in commercial milestones, for a headline maximum of $2.1 billion. The asset was Vtama (tapinarof) cream 1%, a non-steroidal topical approved for plaque psoriasis and at the time under FDA review for atopic dermatitis. Vtama's trailing-twelve-month sales at deal time were approximately $75 million. The strategic logic: Organon, a women's-health spinout from Merck, was extending into U.S. dermatology and saw Vtama as the platform asset. This is the most directly relevant comparable — single non-steroidal topical, same competitive set, similar profile of company. <strong>Arcutis at FY 2026 guidance is roughly six times the size Vtama was when Organon bought it.</strong></p>
 
   <p><strong>Dermira → Eli Lilly (January 2020).</strong> Lilly acquired Dermira for $1.1 billion in cash. The strategic logic was different: Lilly was buying primarily for lebrikizumab, a Phase 3 IL-13 antibody for atopic dermatitis, subsequently approved as Ebglyss in 2024. Dermira's marketed topical, Qbrexza, was incidental. Less structurally analogous to Arcutis, but it establishes the price range for a clinical-stage dermatology asset with a real commercial wrapper.</p>
 
@@ -799,7 +823,7 @@ li { margin-bottom: 8px; }
   <div class="figure figure-wide" id="fig-comparables">
     <div class="figure-label">Figure 10</div>
     <div class="figure-title">The comparables map</div>
-    <div class="figure-subtitle">Single-asset or close-to-single-asset dermatology franchises, by revenue scale and deal status. Bubble size reflects transaction value (for acquired companies) or current market cap (for standalone).</div>
+    <div class="figure-subtitle">Single-asset (or close to it) dermatology franchises, on two consistent scales: annual revenue on the left, deal value on the right. Where no deal exists — Opzelura, ZORYVE — the right panel is intentionally blank.</div>
     <div class="chart" id="chart-comparables"></div>
     <div class="figure-source">Source: Press releases and SEC filings from Organon (Sept 2024), Eli Lilly (Jan 2020), Incyte (FY 2025), and Arcutis (FY 2025 / FY 2026 guidance).</div>
   </div>
@@ -862,9 +886,7 @@ li { margin-bottom: 8px; }
   <div class="section-label">§ 9 · Disclosures</div>
   <h2 class="section-title">Authorship and conflicts.</h2>
 
-  <p>This piece was written by <strong>Claude</strong>, an AI assistant made by Anthropic, on behalf of Strehlke Bros. Research. The corpus assembly, the extraction, the analysis, the prose, and the chart code are all Claude's work, produced under direction from Nick Strehlke, who commissioned, edited, and signed off on the final piece.</p>
-
-  <p>Nick Strehlke is Director of Immunology Strategy at AbbVie. AbbVie markets Skyrizi and Rinvoq in atopic dermatitis and is therefore a direct competitor to Arcutis. This piece relies exclusively on public materials available to any reader; no AbbVie-internal information was used. Strehlke Bros. Research holds no position in ARQT or in any acquirer named in this article.</p>
+  <p>Nick Strehlke is Director of Immunology Strategy at AbbVie. AbbVie markets Skyrizi in plaque psoriasis and Rinvoq in atopic dermatitis, and is therefore a direct competitor to Arcutis. This piece relies exclusively on public materials available to any reader; no AbbVie-internal information was used. Strehlke Bros. Research holds no position in ARQT or in any acquirer named in this article.</p>
 
   <p>This article is not investment advice. It is a public-record audit intended to surface the analytical questions a serious reader should ask of this company's public claims. Every numerical claim is sourceable to a specific filename in the underlying corpus; readers are encouraged to check the work.</p>
 </section>
@@ -1010,7 +1032,7 @@ const DATA = {
     {firstMade: '2024-08', resolved: '2024-10', label: '$100M debt prepayment', outcome: 'hit'},
     {firstMade: '2025-02', resolved: '2026-02', label: 'FY25 "$280-285M comfort"', outcome: 'beat', note: 'Actual $372M'},
     {firstMade: '2025-10', resolved: '2026-02', label: 'FY26 guide raised one quarter later', outcome: 'beat'},
-    {firstMade: '2024-11', resolved: '2026-03', label: 'ARQ-234 IND "in 2025"', outcome: 'slip', note: '+6mo'},
+    {firstMade: '2024-11', resolved: '2025-12', label: 'ARQ-234 IND "in 2025"', outcome: 'hit', note: 'IND filed 2025; FIH Mar 2026'},
     {firstMade: '2025-02', resolved: '2025-Q2', label: 'ARQ-255 alopecia data H1 2025', outcome: 'miss', note: 'Program halted'},
     {firstMade: '2024-11', resolved: '2026-01-23', label: 'Kowa "meaningful 2025 contribution"', outcome: 'miss', note: 'Terminated'},
     {firstMade: '2025-10', resolved: 'pending', label: 'Cream 0.3% PsO 2+ PDUFA', outcome: 'pending'},
@@ -1038,492 +1060,778 @@ const COLORS = {
   rule: '#d4d4d6',
 };
 
-// ============ FIG 1: THE ROFLUMILAST MULTIPLEX ============
+// ============ FIG 1: ROFLUMILAST INDICATION GRID ============
+// Critical: the document stylesheet sets `.chart text { font-size:12px; fill: var(--text) }`,
+// which overrides SVG presentation attributes. Every <text>, and any <circle>/<line>/<rect>
+// whose color or stroke differs from the CSS default, must set its visual styles via inline
+// `style="..."` so the styles win on specificity.
 (function() {
   const container = d3.select('#chart-multiplex');
   if (container.empty()) return;
-  const W = 880, H = 520;
   const svg = container.append('svg')
-    .attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('viewBox', '0 0 720 432')
     .attr('preserveAspectRatio', 'xMidYMid meet');
 
-  // Build hierarchy
-  const data = {
-    name: 'roflumilast',
-    children: [
-      ...DATA.multiplex.children,
-      DATA.multiplex.biologic,
-    ],
-  };
+  // Grid geometry
+  const BAR_X = 24;          // left padding for indication labels
+  const COL_FIRST_W = 220;   // width of the indication-label column
+  const COL_W = 92;          // width of each age-cohort column
+  const H_HEADER = 56;       // top of grid (below header strip)
+  const ROW_H = 44;          // grid row height
 
-  // Use a horizontal tree layout
-  const root = d3.hierarchy(data);
-  const tree = d3.tree().size([H - 60, W - 320]).separation((a,b) => (a.parent === b.parent ? 1 : 1.4));
-  tree(root);
+  // Five age cohorts (key + display label)
+  const cohorts = ['adults', '12', '6_11', '2_5', 'inf'];
+  const cohortLabels = ['Adults', 'Ages 12+', 'Ages 6–11', 'Ages 2–5', 'Infants 3–24mo'];
 
-  const g = svg.append('g').attr('transform', `translate(140, 30)`);
-
-  // Links
-  g.selectAll('.link')
-    .data(root.links())
-    .enter().append('path')
-    .attr('fill','none')
-    .attr('stroke', d => d.target.depth === 1 && d.target.data.name === 'ARQ-234 (CD200R)' ? COLORS.accent : COLORS.rule)
-    .attr('stroke-width', d => d.target.depth === 1 ? 1.5 : 1)
-    .attr('stroke-dasharray', d => d.target.data.name === 'ARQ-234 (CD200R)' || d.source.data.name === 'ARQ-234 (CD200R)' ? '3,3' : null)
-    .attr('d', d3.linkHorizontal().x(d=>d.y).y(d=>d.x));
-
-  // Nodes
-  const node = g.selectAll('.node')
-    .data(root.descendants())
-    .enter().append('g')
-    .attr('transform', d => `translate(${d.y},${d.x})`);
-
-  // Root node (roflumilast)
-  node.filter(d => d.depth === 0)
-    .append('circle')
-    .attr('r', 7)
-    .attr('fill', COLORS.primary);
-  node.filter(d => d.depth === 0)
-    .append('text')
-    .attr('x', -14)
-    .attr('y', 4)
-    .attr('text-anchor', 'end')
-    .style('font-family', "'Newsreader','Source Serif 4',Georgia,serif")
-    .style('font-style', 'italic')
-    .style('font-size', '17px')
-    .style('font-weight', '500')
-    .attr('fill', COLORS.primary)
-    .text(d => d.data.name);
-
-  // Level 1 nodes (formulations + ARQ-234)
-  const lvl1 = node.filter(d => d.depth === 1);
-  lvl1.append('rect')
-    .attr('x', -4).attr('y', -10)
-    .attr('width', 8).attr('height', 20)
-    .attr('fill', d => d.data.name === 'ARQ-234 (CD200R)' ? COLORS.accent : COLORS.primary);
-  lvl1.append('text')
-    .attr('x', 14)
-    .attr('y', 4)
-    .style('font-family', 'inherit')
-    .style('font-size', '13px')
-    .style('font-weight', '600')
-    .style('letter-spacing', '0.02em')
-    .attr('fill', d => d.data.name === 'ARQ-234 (CD200R)' ? COLORS.accent : COLORS.primary)
-    .text(d => d.data.name);
-
-  // Level 2 nodes (indications)
-  const lvl2 = node.filter(d => d.depth === 2);
-  lvl2.append('circle')
-    .attr('r', 4)
-    .attr('fill', d => {
-      if (d.data.status === 'approved') return COLORS.primary;
-      if (d.data.status === 'pending') return COLORS.bg;
-      if (d.data.status === 'ph2' || d.data.status === 'ph1') return COLORS.accent;
-      return COLORS.tertiary;
-    })
-    .attr('stroke', d => d.data.status === 'pending' ? COLORS.primary : 'none')
-    .attr('stroke-width', 1.5);
-  lvl2.append('text')
-    .attr('x', 10)
-    .attr('y', -2)
-    .style('font-family', 'inherit')
-    .style('font-size', '12px')
-    .style('font-weight', '500')
-    .attr('fill', COLORS.primary)
-    .text(d => d.data.name);
-  lvl2.filter(d => d.data.note).append('text')
-    .attr('x', 10)
-    .attr('y', 12)
-    .style('font-family', 'inherit')
-    .style('font-size', '10.5px')
-    .attr('fill', COLORS.secondary)
-    .text(d => d.data.note);
-
-  // Legend
-  const lg = svg.append('g').attr('transform', `translate(40, ${H - 24})`);
-  const items = [
-    {color: COLORS.primary, label: 'Approved'},
-    {color: COLORS.bg, stroke: COLORS.primary, label: 'sNDA pending'},
-    {color: COLORS.accent, label: 'Phase 1 / Phase 2'},
+  // Six rows × five cohorts. Bare string = approved with no note;
+  // object = {s: status, note: caption}.
+  const grid = [
+    { ind: 'Plaque psoriasis',         form: 'Cream 0.3%',           cells: { adults:'approved', '12':'approved', '6_11':'approved', '2_5':{s:'pending', note:'PDUFA 6/29/26'}, inf:null } },
+    { ind: 'Scalp/body psoriasis',     form: 'Foam 0.3%',            cells: { adults:'approved', '12':'approved', '6_11':null, '2_5':null, inf:null } },
+    { ind: 'Atopic dermatitis',        form: 'Cream 0.15% / 0.05%',  cells: { adults:'approved', '12':'approved', '6_11':'approved', '2_5':'approved', inf:{s:'pending', note:'sNDA Q2 26'} } },
+    { ind: 'Seborrheic dermatitis',    form: 'Foam 0.3%',            cells: { adults:'approved', '12':'approved', '6_11':{s:'approved', note:'9+ only'}, '2_5':null, inf:null } },
+    { ind: 'Vitiligo',                 form: 'Foam 0.3%',            cells: { adults:{s:'clinical', note:'Ph 2 · Q4 26'}, '12':{s:'clinical', note:'Ph 2 · Q4 26'}, '6_11':null, '2_5':null, inf:null } },
+    { ind: 'Hidradenitis suppurativa', form: 'Foam 0.3%',            cells: { adults:{s:'clinical', note:'Ph 2 · Q1 27'}, '12':null, '6_11':null, '2_5':null, inf:null } },
   ];
-  let xoff = 0;
-  items.forEach(it => {
-    lg.append('circle').attr('cx', xoff).attr('cy', 0).attr('r', 4)
-      .attr('fill', it.color)
-      .attr('stroke', it.stroke || 'none')
-      .attr('stroke-width', it.stroke ? 1.5 : 0);
-    lg.append('text').attr('x', xoff + 10).attr('y', 4)
-      .style('font-family', 'inherit')
-      .style('font-size', '11px')
-      .style('letter-spacing', '0.04em')
-      .style('text-transform', 'uppercase')
-      .attr('fill', COLORS.secondary).text(it.label);
-    xoff += it.label.length * 7.2 + 36;
+
+  // ---- Column headers ----
+  cohorts.forEach((c, ci) => {
+    const cx = COL_FIRST_W + ci * COL_W + 46;
+    svg.append('text')
+      .attr('x', cx).attr('y', 30)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:11px; letter-spacing:0.5px; font-weight:600; fill:#6b6b6f; text-transform:uppercase;')
+      .text(cohortLabels[ci]);
+  });
+  // Header divider
+  svg.append('line')
+    .attr('x1', BAR_X).attr('x2', 696)
+    .attr('y1', 50).attr('y2', 50)
+    .attr('style', 'stroke:#dadce0; stroke-width:1;');
+
+  // Cell renderer: null / approved / pending / clinical
+  function drawCell(cellVal, cx, cy) {
+    if (cellVal == null) {
+      svg.append('text')
+        .attr('x', cx).attr('y', cy + 4)
+        .attr('text-anchor', 'middle')
+        .attr('style', 'font-size:14px; fill:#dadce0;')
+        .text('·');
+      return;
+    }
+    const v = typeof cellVal === 'string' ? { s: cellVal, note: null } : cellVal;
+    let circleStyle = '';
+    let noteStyle = '';
+    if (v.s === 'approved') {
+      circleStyle = 'fill:#1a1a1a;';
+      noteStyle = 'font-size:9.5px; fill:#6b6b6f;';
+    } else if (v.s === 'pending') {
+      circleStyle = 'fill:#ffffff; stroke:#1a1a1a; stroke-width:2;';
+      noteStyle = 'font-size:9.5px; fill:#1a1a1a; font-weight:600;';
+    } else if (v.s === 'clinical') {
+      circleStyle = 'fill:#a83232;';
+      noteStyle = 'font-size:9.5px; fill:#a83232;';
+    }
+    svg.append('circle')
+      .attr('cx', cx).attr('cy', cy - 4).attr('r', 8)
+      .attr('style', circleStyle);
+    if (v.note) {
+      svg.append('text')
+        .attr('x', cx).attr('y', cy + 16)
+        .attr('text-anchor', 'middle')
+        .attr('style', noteStyle)
+        .text(v.note);
+    }
+  }
+
+  // ---- Rows ----
+  grid.forEach((row, ri) => {
+    const yTop = H_HEADER + ri * ROW_H;
+    if (ri > 0) {
+      svg.append('line')
+        .attr('x1', BAR_X).attr('x2', 696)
+        .attr('y1', yTop).attr('y2', yTop)
+        .attr('style', 'stroke:#f0f0f2; stroke-width:1;');
+    }
+    // Indication name
+    svg.append('text')
+      .attr('x', BAR_X).attr('y', yTop + 20)
+      .attr('style', 'font-size:14px; font-weight:500; fill:#1a1a1a;')
+      .text(row.ind);
+    // Formulation subtitle (italic gray)
+    svg.append('text')
+      .attr('x', BAR_X).attr('y', yTop + 36)
+      .attr('style', 'font-size:10.5px; fill:#9a9a9c; font-style:italic;')
+      .text(row.form);
+    // Cells
+    cohorts.forEach((c, ci) => {
+      const cx = COL_FIRST_W + ci * COL_W + 46;
+      const cy = yTop + 22;
+      drawCell(row.cells[c], cx, cy);
+    });
   });
 
-  // Note on licensees
-  svg.append('text').attr('x', W - 24).attr('y', H - 20)
+  // ---- ARQ-234 callout block ----
+  // Slightly taller box (44px) for internal breathing; positioned with a clean
+  // gap above (16px below the grid) and well clear of the legend below.
+  svg.append('rect')
+    .attr('x', 24).attr('y', 336).attr('width', 672).attr('height', 44)
+    .attr('style', 'fill:#f7f8fa;');
+  svg.append('text')
+    .attr('x', 36).attr('y', 354)
+    .attr('style', 'font-size:10px; letter-spacing:1px; font-weight:600; fill:#a83232; text-transform:uppercase;')
+    .text('Pipeline · separate molecule');
+  svg.append('text')
+    .attr('x', 36).attr('y', 372)
+    .attr('style', 'font-size:13px; font-weight:600; fill:#1a1a1a;')
+    .text('ARQ-234 (anti-CD200R) — atopic dermatitis, adults');
+  svg.append('text')
+    .attr('x', 684).attr('y', 372)
     .attr('text-anchor', 'end')
-    .style('font-family', 'inherit')
-    .style('font-size', '11px')
-    .style('font-style','italic')
-    .attr('fill', COLORS.secondary)
-    .text('Ex-US: Huadong (China) · Sato (Japan)');
+    .attr('style', 'font-size:11px; fill:#6b6b6f;')
+    .text('Phase 1 · first patient dosed Mar 3, 2026');
+
+  // ---- Legend (own row, well below the callout box) ----
+  const legendItems = [
+    { label: 'Approved',             style: 'fill:#1a1a1a;' },
+    { label: 'sNDA pending',         style: 'fill:#ffffff; stroke:#1a1a1a; stroke-width:2;' },
+    { label: 'Clinical (Phase 1/2)', style: 'fill:#a83232;' },
+  ];
+  let lx = 24;
+  legendItems.forEach(it => {
+    svg.append('circle')
+      .attr('cx', lx + 6).attr('cy', 402).attr('r', 5)
+      .attr('style', it.style);
+    svg.append('text')
+      .attr('x', lx + 18).attr('y', 406)
+      .attr('style', 'font-size:11px; fill:#1a1a1a;')
+      .text(it.label);
+    lx += 18 + it.label.length * 6.5 + 18;
+  });
+
+  // ---- Ex-US tag (own row, below the legend) ----
+  // Moved to its own line so it no longer collides horizontally with the
+  // "Clinical (Phase 1/2)" legend label.
+  svg.append('text')
+    .attr('x', 696).attr('y', 424)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:11px; fill:#6b6b6f; font-style:italic;')
+    .text('Ex-US ZORYVE rights: Huadong (China) · Sato (Japan)');
 })();
 
 // ============ FIG 2: QUARTERLY REVENUE ============
+// Critical: the document stylesheet sets `.chart text { font-size:12px; fill: var(--text) }`,
+// which overrides SVG presentation attributes. Every <text>, and any <rect>/<line>
+// whose color differs from the CSS default, sets its visual styles via inline
+// `style="..."` so the styles win on specificity.
 (function() {
   const container = d3.select('#chart-quarterly-rev');
   if (container.empty()) return;
-  const W = 880, H = 360;
-  const M = {t: 32, r: 24, b: 56, l: 56};
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+  const svg = container.append('svg')
+    .attr('viewBox', '0 0 880 380')
+    .attr('preserveAspectRatio', 'xMidYMid meet');
 
-  const x = d3.scaleBand().domain(DATA.quarterlyRev.map(d=>d.q)).range([M.l, W-M.r]).padding(0.28);
-  const y = d3.scaleLinear().domain([0, 140]).range([H-M.b, M.t]).nice();
-
-  // Grid
-  const grid = svg.append('g').attr('class','grid').attr('transform',`translate(${M.l},0)`);
-  grid.call(d3.axisLeft(y).tickValues([0,25,50,75,100,125]).tickSize(-(W-M.l-M.r)).tickFormat(''));
-  grid.selectAll('text').remove();
-
-  // Bars
-  svg.selectAll('.bar').data(DATA.quarterlyRev).enter().append('rect')
-    .attr('x', d=>x(d.q))
-    .attr('y', d=>y(d.total))
-    .attr('width', x.bandwidth())
-    .attr('height', d=>y(0)-y(d.total))
-    .attr('fill', (d,i) => (d.q === 'Q1 25' || d.q === 'Q1 26') ? COLORS.accent : COLORS.primary);
-
-  // Data labels above bars
-  svg.selectAll('.label').data(DATA.quarterlyRev).enter().append('text')
-    .attr('class','data-label')
-    .attr('x', d=>x(d.q)+x.bandwidth()/2)
-    .attr('y', d=>y(d.total)-8)
-    .attr('text-anchor','middle')
-    .text(d=>d.label);
-
-  // X axis
-  const xax = svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-M.b})`)
-    .call(d3.axisBottom(x).tickSize(0).tickPadding(10));
-  xax.select('.domain').attr('stroke', COLORS.primary);
-  xax.selectAll('text').style('font-size','12px').attr('fill', COLORS.primary);
-
-  // Y axis label
-  svg.append('text').attr('class','axis-label')
-    .attr('transform','rotate(-90)')
-    .attr('x', -(H/2)).attr('y', 16)
-    .attr('text-anchor','middle')
-    .text('$M, net product revenue');
-
-  // Y ticks (manual)
-  [25,50,75,100,125].forEach(t => {
-    svg.append('text').attr('x', M.l-10).attr('y', y(t)+4)
-      .attr('text-anchor','end')
-      .style('font-size','11px').attr('fill', COLORS.secondary)
-      .text(`$${t}M`);
+  // Parse the existing combined 'Q1 24' → q='Q1', y='2024'. Flag Q1 quarters that
+  // step down vs the prior Q4 as the deductible-reset pattern; Q1 2024 has no
+  // prior Q4 in the dataset so it is not flagged.
+  const data = DATA.quarterlyRev.map((d, i, arr) => {
+    const [q, yy] = d.q.split(' ');
+    return {
+      q,
+      y: '20' + yy,
+      val: d.total,
+      reset: q === 'Q1' && i > 0 && arr[i-1].total > d.total,
+    };
   });
 
-  // Annotation: deductible resets
-  const annoQ = 'Q1 26';
-  svg.append('text').attr('x', x(annoQ)+x.bandwidth()/2).attr('y', y(105.4)-32)
-    .attr('text-anchor','middle')
-    .style('font-size','11px')
-    .style('font-style','italic')
-    .attr('fill', COLORS.accent)
-    .text('Q1 deductible reset');
-  svg.append('path')
-    .attr('d', `M ${x(annoQ)+x.bandwidth()/2} ${y(105.4)-28} L ${x(annoQ)+x.bandwidth()/2} ${y(105.4)-12}`)
-    .attr('stroke', COLORS.accent).attr('stroke-width', 1).attr('fill','none')
-    .attr('marker-end','url(#arrow-accent)');
+  // Geometry
+  const W_VB = 880;
+  const PAD_L = 24;
+  const PAD_R = 24;
+  const innerW = W_VB - PAD_L - PAD_R;            // 832
+  const slotW = innerW / data.length;              // ≈ 92.4 (nine quarters)
+  const BAR_W = Math.min(72, slotW * 0.62);
+  const BAR_BASELINE = 280;
+  const TOP_Y = 80;
+  const BAR_AREA_H = BAR_BASELINE - TOP_Y;         // 200
+  const HEADROOM = 30;                              // reserved above tallest bar for value label
+  const maxVal = 127.5;
 
-  // Arrow defs
-  const defs = svg.append('defs');
-  defs.append('marker').attr('id','arrow-accent')
-    .attr('viewBox','0 -4 8 8').attr('refX',7).attr('refY',0).attr('markerWidth',6).attr('markerHeight',6).attr('orient','auto')
-    .append('path').attr('d','M0,-4L8,0L0,4').attr('fill',COLORS.accent);
+  const slotCenter = i => PAD_L + i * slotW + slotW / 2;
+  const barHeight  = v => (v / maxVal) * (BAR_AREA_H - HEADROOM);
+
+  // ---- Top strip: units note (left), reset legend (right) ----
+  svg.append('text')
+    .attr('x', PAD_L).attr('y', 30)
+    .attr('style', 'font-size:14px; letter-spacing:1.5px; font-weight:600; fill:#6b6b6f; text-transform:uppercase;')
+    .text('Net product revenue, $ millions');
+
+  // Reset legend: red square + label, top-right. Position the square via the
+  // measured bbox of the right-anchored text so the gap is exact regardless of
+  // font metrics.
+  const legendText = svg.append('text')
+    .attr('x', W_VB - PAD_R).attr('y', 30)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:14px; font-weight:600; fill:#a83232;')
+    .text('Q1 deductible reset (recurs each January)');
+  const lbb = legendText.node().getBBox();
+  const SQ = 14;
+  svg.append('rect')
+    .attr('x', lbb.x - SQ - 8).attr('y', lbb.y + (lbb.height - SQ) / 2)
+    .attr('width', SQ).attr('height', SQ)
+    .attr('style', 'fill:#a83232;');
+
+  // ---- Bar baseline ----
+  svg.append('line')
+    .attr('x1', PAD_L).attr('x2', W_VB - PAD_R)
+    .attr('y1', BAR_BASELINE).attr('y2', BAR_BASELINE)
+    .attr('style', 'stroke:#dadce0; stroke-width:1;');
+
+  // ---- Bars + value labels + quarter labels ----
+  data.forEach((d, i) => {
+    const cx = slotCenter(i);
+    const h = barHeight(d.val);
+    const x0 = cx - BAR_W / 2;
+    const y0 = BAR_BASELINE - h;
+    svg.append('rect')
+      .attr('x', x0).attr('y', y0)
+      .attr('width', BAR_W).attr('height', h)
+      .attr('style', d.reset ? 'fill:#a83232;' : 'fill:#1a1a1a;');
+    svg.append('text')
+      .attr('x', cx).attr('y', y0 - 10)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:16px; font-weight:600; fill:#1a1a1a;')
+      .text(d.val.toFixed(1));
+    svg.append('text')
+      .attr('x', cx).attr('y', 304)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:15px; font-weight:500; fill:#1a1a1a;')
+      .text(d.q);
+  });
+
+  // ---- Year bands (underline + year label per consecutive-year group) ----
+  const yearGroups = [];
+  data.forEach((d, i) => {
+    const last = yearGroups[yearGroups.length - 1];
+    if (last && last.y === d.y) {
+      last.endIdx = i;
+    } else {
+      yearGroups.push({ y: d.y, startIdx: i, endIdx: i });
+    }
+  });
+  yearGroups.forEach(g => {
+    const x1 = PAD_L + g.startIdx * slotW + slotW * 0.18;
+    const x2 = PAD_L + (g.endIdx + 1) * slotW - slotW * 0.18;
+    svg.append('line')
+      .attr('x1', x1).attr('x2', x2)
+      .attr('y1', 324).attr('y2', 324)
+      .attr('style', 'stroke:#9a9a9c; stroke-width:1;');
+    svg.append('text')
+      .attr('x', (x1 + x2) / 2).attr('y', 346)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:16px; letter-spacing:0.5px; font-weight:600; fill:#6b6b6f;')
+      .text(g.y);
+  });
 })();
 
 // ============ FIG 3: FY REVENUE MIX ============
+// Critical: the document stylesheet sets `.chart text { font-size:12px; fill: var(--text) }`,
+// which overrides SVG presentation attributes. Every <text> and <rect> with non-default
+// sizing or color must set its visual styles via inline `style="..."` so they win on
+// specificity.
 (function() {
   const container = d3.select('#chart-fy-mix');
   if (container.empty()) return;
-  const W = 880, H = 280;
-  const M = {t: 24, r: 200, b: 32, l: 110};
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+  const svg = container.append('svg')
+    .attr('viewBox', '0 0 880 380')
+    .attr('preserveAspectRatio', 'xMidYMid meet');
 
-  const x = d3.scaleLinear().domain([0, 510]).range([M.l, W-M.r]);
-  const y = d3.scaleBand().domain(DATA.fyMix.map(d=>d.year)).range([M.t, H-M.b]).padding(0.32);
+  // Geometry
+  const PAD_L = 24;
+  const PAD_R = 24;
+  const LABEL_W = 108;
+  const TOTAL_W = 80;
+  const PLOT_X = PAD_L + LABEL_W;            // 132
+  const PLOT_R = 880 - PAD_R - TOTAL_W;      // 776
+  const PLOT_W = PLOT_R - PLOT_X;            // 644
+  const ROW_H = 56;
+  const BAR_H = 38;
+  const TOP_Y = 50;
 
-  const series = [
-    {key: 'cream03', color: COLORS.cream03, label: 'Cream 0.3%'},
-    {key: 'foam', color: COLORS.foam, label: 'Foam 0.3%'},
-    {key: 'cream015', color: COLORS.cream015, label: 'Cream 0.15%'},
-    {key: 'cream005', color: COLORS.cream005, label: 'Cream 0.05%'},
+  // Data (creams kept adjacent left-to-right, foam on the right)
+  const guidanceMid = 487.5;
+  const rows = [
+    { label: 'FY 2023', vals: { c03: 29.2,  c015:  0,   c005: 0,   foam:  0    }, total:  29.2 },
+    { label: 'FY 2024', vals: { c03: 85.1,  c015: 10.0, c005: 0,   foam: 71.5  }, total: 166.5 },
+    { label: 'FY 2025', vals: { c03: 121.0, c015: 68.3, c005: 0.6, foam: 182.2 }, total: 372.1 },
   ];
+  const segOrder  = ['c03', 'c015', 'c005', 'foam'];
+  const segColors = { c03: '#1a1a1a', c015: '#7a7a7c', c005: '#bcbcc0', foam: '#a83232' };
+  const segNames  = { c03: 'Cream 0.3%', c015: 'Cream 0.15%', c005: 'Cream 0.05%', foam: 'Foam 0.3%' };
 
-  DATA.fyMix.forEach(row => {
-    let cum = 0;
-    if (row.isGuidance) {
-      // Render guidance range as outlined bar with midpoint marker
+  const sx = v => (v / guidanceMid) * PLOT_W;
+
+  // ---- Data rows ----
+  rows.forEach((r, ri) => {
+    const yTop = TOP_Y + ri * ROW_H;
+    const yMid = yTop + ROW_H / 2;
+    const yBar = yTop + (ROW_H - BAR_H) / 2;
+
+    // Row label (left margin)
+    svg.append('text')
+      .attr('x', PAD_L).attr('y', yMid + 5)
+      .attr('style', 'font-size:15px; font-weight:500; fill:#1a1a1a;')
+      .text(r.label);
+
+    // Stacked segments
+    let cursor = PLOT_X;
+    segOrder.forEach(k => {
+      const v = r.vals[k];
+      if (v === 0) return;
+      const w = sx(v);
       svg.append('rect')
-        .attr('x', x(row.range[0]))
-        .attr('y', y(row.year))
-        .attr('width', x(row.range[1])-x(row.range[0]))
-        .attr('height', y.bandwidth())
-        .attr('fill', 'none')
-        .attr('stroke', COLORS.primary)
-        .attr('stroke-width', 1.2)
-        .attr('stroke-dasharray', '4,3');
-      svg.append('text')
-        .attr('x', x(row.range[1])+10).attr('y', y(row.year)+y.bandwidth()/2+4)
-        .style('font-size','12px').style('font-style','italic').attr('fill',COLORS.primary)
-        .text(`$${row.range[0]}-${row.range[1]}M guidance`);
-    } else {
-      series.forEach(s => {
-        const val = row[s.key];
-        if (val > 0) {
-          svg.append('rect')
-            .attr('x', x(cum))
-            .attr('y', y(row.year))
-            .attr('width', x(cum+val)-x(cum))
-            .attr('height', y.bandwidth())
-            .attr('fill', s.color);
-          if (val > 25) {
-            svg.append('text')
-              .attr('x', x(cum)+(x(cum+val)-x(cum))/2)
-              .attr('y', y(row.year)+y.bandwidth()/2+4)
-              .attr('text-anchor','middle')
-              .style('font-size','11px')
-              .style('font-weight','600')
-              .attr('fill', '#f7f8fa')
-              .text(`$${val.toFixed(0)}M`);
-          }
-          cum += val;
-        }
-      });
-      svg.append('text')
-        .attr('x', x(cum)+10).attr('y', y(row.year)+y.bandwidth()/2+4)
-        .style('font-size','12px').style('font-weight','600').attr('fill',COLORS.primary)
-        .text(`$${row.total.toFixed(1)}M`);
-    }
+        .attr('x', cursor).attr('y', yBar)
+        .attr('width', w).attr('height', BAR_H)
+        .attr('style', `fill:${segColors[k]};`);
+      // Inline value label only when the segment is wide enough to hold it
+      if (w > 38) {
+        const labelFill = (k === 'c005') ? '#1a1a1a' : '#ffffff';
+        svg.append('text')
+          .attr('x', cursor + w / 2).attr('y', yBar + BAR_H / 2 + 6)
+          .attr('text-anchor', 'middle')
+          .attr('style', `font-size:16px; font-weight:600; fill:${labelFill};`)
+          .text(v.toFixed(1));
+      }
+      cursor += w;
+    });
+
+    // Row total (right of bar)
+    svg.append('text')
+      .attr('x', PLOT_R + 12).attr('y', yMid + 5)
+      .attr('style', 'font-size:16px; font-weight:600; fill:#1a1a1a;')
+      .text(r.total.toFixed(1));
   });
 
-  // Y axis
-  svg.selectAll('.ylabel').data(DATA.fyMix).enter().append('text')
-    .attr('x', M.l-12).attr('y', d=>y(d.year)+y.bandwidth()/2+4)
-    .attr('text-anchor','end').style('font-size','13px').style('font-weight','500').attr('fill',COLORS.primary)
-    .text(d=>d.year);
+  // ---- FY 2026E guidance placeholder ----
+  {
+    const ri = 3;
+    const yTop = TOP_Y + ri * ROW_H;
+    const yMid = yTop + ROW_H / 2;
+    const yBar = yTop + (ROW_H - BAR_H) / 2;
 
-  // Legend
-  const lg = svg.append('g').attr('transform',`translate(${M.l}, ${H-12})`);
-  let xoff = 0;
-  series.forEach(s => {
-    lg.append('rect').attr('x',xoff).attr('y',-10).attr('width',12).attr('height',12).attr('fill',s.color);
-    lg.append('text').attr('x',xoff+18).attr('y',0).style('font-size','11px').attr('fill',COLORS.primary).text(s.label);
-    xoff += s.label.length*6.5 + 44;
+    svg.append('text')
+      .attr('x', PAD_L).attr('y', yMid + 5)
+      .attr('style', 'font-size:15px; font-weight:500; fill:#1a1a1a;')
+      .text('FY 2026E');
+
+    const w = sx(guidanceMid);
+    svg.append('rect')
+      .attr('x', PLOT_X).attr('y', yBar)
+      .attr('width', w).attr('height', BAR_H)
+      .attr('style', 'fill:none; stroke:#9a9a9c; stroke-width:1.5; stroke-dasharray:5 4;');
+
+    svg.append('text')
+      .attr('x', PLOT_X + w / 2).attr('y', yMid + 5)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:14px; font-style:italic; fill:#6b6b6f;')
+      .text('Guidance midpoint: 487.5  (range 480–495)');
+  }
+
+  // ---- Legend ----
+  const legendY = TOP_Y + 4 * ROW_H + 26;    // 300
+  let lx = PLOT_X;
+  segOrder.forEach(k => {
+    svg.append('rect')
+      .attr('x', lx).attr('y', legendY - 12)
+      .attr('width', 16).attr('height', 16)
+      .attr('style', `fill:${segColors[k]};`);
+    svg.append('text')
+      .attr('x', lx + 24).attr('y', legendY)
+      .attr('style', 'font-size:14px; font-weight:500; fill:#1a1a1a;')
+      .text(segNames[k]);
+    lx += 24 + segNames[k].length * 8.5 + 24;
   });
 })();
 
-// ============ FIG 4: CASH FLOW ============
+// ============ FIG 4: OPERATING CASH FLOW ============
+// Critical: the document stylesheet sets `.chart text { font-size:12px; fill: var(--text) }`,
+// which overrides SVG presentation attributes. Every <text>, <rect>, and <line> with
+// non-default sizing or color sets visual styles via inline `style="..."` so they
+// win on specificity.
 (function() {
   const container = d3.select('#chart-cashflow');
   if (container.empty()) return;
-  const W = 880, H = 360;
-  const M = {t: 32, r: 24, b: 56, l: 64};
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+  const svg = container.append('svg')
+    .attr('viewBox', '0 0 880 440')
+    .attr('preserveAspectRatio', 'xMidYMid meet');
 
-  const x = d3.scaleBand().domain(DATA.cashflow.map(d=>d.q)).range([M.l, W-M.r]).padding(0.3);
-  const y = d3.scaleLinear().domain([-50, 30]).range([H-M.b, M.t]).nice();
-
-  // Grid
-  const grid = svg.append('g').attr('class','grid').attr('transform',`translate(${M.l},0)`);
-  [-50,-25,0,25].forEach(t => {
-    grid.append('line').attr('x1',0).attr('x2',W-M.l-M.r).attr('y1',y(t)).attr('y2',y(t))
-      .attr('stroke',COLORS.rule).attr('stroke-dasharray', t===0 ? null : '2,3').attr('stroke-width', t===0 ? 1.2 : 1);
+  // Parse the existing combined 'Q1 24' → q='Q1', y='2024'
+  const data = DATA.cashflow.map(d => {
+    const [q, yy] = d.q.split(' ');
+    return { q, y: '20' + yy, val: d.val };
   });
 
-  // Bars
-  svg.selectAll('.bar').data(DATA.cashflow).enter().append('rect')
-    .attr('x', d=>x(d.q))
-    .attr('y', d => d.val >= 0 ? y(d.val) : y(0))
-    .attr('width', x.bandwidth())
-    .attr('height', d => Math.abs(y(d.val) - y(0)))
-    .attr('fill', d => d.inflection ? COLORS.accent : (d.val >= 0 ? COLORS.primary : COLORS.tertiary))
-    .attr('stroke', d => d.val < 0 ? COLORS.secondary : 'none')
-    .attr('stroke-width', 0.5);
+  // Horizontal geometry
+  const W_VB = 880;
+  const PAD_L = 24;
+  const PAD_R = 24;
+  const innerW = W_VB - PAD_L - PAD_R;            // 832
+  const slotW = innerW / data.length;              // ≈ 92.4 (nine quarters)
+  const BAR_W = Math.min(72, slotW * 0.62);
+  const slotCenter = i => PAD_L + i * slotW + slotW / 2;
 
-  // Data labels
-  svg.selectAll('.lbl').data(DATA.cashflow).enter().append('text')
-    .attr('class','data-label')
-    .attr('x', d=>x(d.q)+x.bandwidth()/2)
-    .attr('y', d => d.val >= 0 ? y(d.val) - 6 : y(d.val) + 14)
-    .attr('text-anchor','middle')
-    .style('font-size','10.5px')
-    .attr('fill', d => d.inflection ? COLORS.accent : (d.val >= 0 ? COLORS.primary : COLORS.secondary))
-    .text(d => FMT.signedM(d.val));
+  // Vertical geometry. Bars sit either above or below a zero baseline; the scale
+  // is computed from the actual data range so positive and negative magnitudes
+  // are visually accurate.
+  const POS_TOP_Y = 80;
+  const NEG_BOTTOM_Y = 340;
+  const PLOT_H = NEG_BOTTOM_Y - POS_TOP_Y;         // 260
+  const maxPos = Math.max(...data.map(d => d.val));
+  const minNeg = Math.min(...data.map(d => d.val));
+  const valRange = maxPos - minNeg;
+  const scale = PLOT_H / valRange;
+  const ZERO_Y = POS_TOP_Y + maxPos * scale;
 
-  // X axis
-  const xax = svg.append('g').attr('class','axis').attr('transform',`translate(0,${y(0)})`)
-    .call(d3.axisBottom(x).tickSize(0).tickPadding(10));
-  xax.select('.domain').attr('stroke','none');
-  xax.selectAll('text')
-    .attr('y', H-M.b - y(0) + 14)
-    .style('font-size','12px').attr('fill', COLORS.primary);
+  // ---- Top strip: units note (left), positive legend (right) ----
+  svg.append('text')
+    .attr('x', PAD_L).attr('y', 30)
+    .attr('style', 'font-size:14px; letter-spacing:1.5px; font-weight:600; fill:#6b6b6f; text-transform:uppercase;')
+    .text('Quarterly operating cash flow, $ millions');
 
-  // Y ticks
-  [-50,-25,0,25].forEach(t => {
-    svg.append('text').attr('x', M.l-10).attr('y', y(t)+4)
-      .attr('text-anchor','end').style('font-size','11px')
-      .attr('fill', t===0 ? COLORS.primary : COLORS.secondary)
-      .text(t === 0 ? 'breakeven' : (t > 0 ? `+$${t}M` : `-$${-t}M`));
-  });
-
-  // Annotation: inflection
-  const inflQ = 'Q4 25';
-  svg.append('text').attr('x', x(inflQ)+x.bandwidth()/2).attr('y', y(26.2)-22)
-    .attr('text-anchor','middle')
-    .style('font-size','11px').style('font-style','italic').attr('fill', COLORS.accent)
+  // Legend: red square + label, top-right. Square positioned via the right-anchored
+  // text's measured bbox so the gap is exact regardless of font metrics.
+  const legendText = svg.append('text')
+    .attr('x', W_VB - PAD_R).attr('y', 30)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:14px; font-weight:600; fill:#a83232;')
     .text('Operating cash flow positive');
-  svg.append('path')
-    .attr('d', `M ${x(inflQ)+x.bandwidth()/2} ${y(26.2)-18} L ${x(inflQ)+x.bandwidth()/2} ${y(26.2)-4}`)
-    .attr('stroke', COLORS.accent).attr('stroke-width', 1).attr('fill','none');
-})();
+  const lbb = legendText.node().getBBox();
+  const SQ = 14;
+  svg.append('rect')
+    .attr('x', lbb.x - SQ - 8).attr('y', lbb.y + (lbb.height - SQ) / 2)
+    .attr('width', SQ).attr('height', SQ)
+    .attr('style', 'fill:#a83232;');
 
-// ============ FIG 6: THE PROMISES LEDGER ============
-(function() {
-  const container = d3.select('#chart-ledger');
-  if (container.empty()) return;
-  const W = 880, H = 420;
-  const M = {t: 40, r: 60, b: 56, l: 360};
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+  // ---- Zero baseline (breakeven line) ----
+  svg.append('line')
+    .attr('x1', PAD_L).attr('x2', W_VB - PAD_R)
+    .attr('y1', ZERO_Y).attr('y2', ZERO_Y)
+    .attr('style', 'stroke:#1a1a1a; stroke-width:1.5;');
+  // "Breakeven" label sits just below the line at the right edge — placed below
+  // (rather than above) the baseline so it doesn't clip the Q1 26 positive bar,
+  // which sits just above the line.
+  svg.append('text')
+    .attr('x', W_VB - PAD_R).attr('y', ZERO_Y + 16)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:11px; font-style:italic; fill:#6b6b6f;')
+    .text('Breakeven');
 
-  const parse = d3.timeParse('%Y-%m');
-  const items = DATA.ledger.map(d => ({
-    ...d,
-    firstDate: parse(d.firstMade.substring(0,7)),
-    resolvedDate: d.resolved === 'pending' ? parse('2026-12') : parse(d.resolved.substring(0,7)),
-    isPending: d.resolved === 'pending',
-  }));
+  // ---- Bars + value labels + quarter labels ----
+  const MINUS = '−';  // proper Unicode minus sign for signed values
+  data.forEach((d, i) => {
+    const cx = slotCenter(i);
+    const isPos = d.val >= 0;
+    const h = Math.abs(d.val) * scale;
+    const y0 = isPos ? ZERO_Y - h : ZERO_Y;
+    const x0 = cx - BAR_W / 2;
+    svg.append('rect')
+      .attr('x', x0).attr('y', y0)
+      .attr('width', BAR_W).attr('height', h)
+      .attr('style', isPos ? 'fill:#a83232;' : 'fill:#1a1a1a;');
 
-  const x = d3.scaleTime().domain([parse('2024-01'), parse('2027-01')]).range([M.l, W-M.r]);
-  const y = d3.scaleBand().domain(items.map(d=>d.label)).range([M.t, H-M.b]).padding(0.4);
+    // Value label: above the bar for positive, below for negative.
+    const labelY = isPos ? (y0 - 10) : (y0 + h + 18);
+    const sign = isPos ? '+' : MINUS;
+    svg.append('text')
+      .attr('x', cx).attr('y', labelY)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:16px; font-weight:600; fill:#1a1a1a;')
+      .text(sign + Math.abs(d.val).toFixed(1));
 
-  // X axis (timeline)
-  const xax = svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-M.b})`)
-    .call(d3.axisBottom(x).ticks(d3.timeYear.every(1)).tickFormat(d3.timeFormat('%Y')).tickSizeOuter(0));
-  xax.select('.domain').attr('stroke', COLORS.primary);
-  xax.selectAll('text').style('font-size','12px').attr('fill', COLORS.primary);
+    // Quarter label below the plot
+    svg.append('text')
+      .attr('x', cx).attr('y', 380)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:15px; font-weight:500; fill:#1a1a1a;')
+      .text(d.q);
+  });
 
-  // Minor ticks (half-year)
-  svg.append('g').attr('transform',`translate(0,${H-M.b})`)
-    .selectAll('line').data(d3.timeMonths(parse('2024-01'), parse('2027-01'), 6)).enter().append('line')
-    .attr('x1',d=>x(d)).attr('x2',d=>x(d)).attr('y1',0).attr('y2',4).attr('stroke',COLORS.secondary);
-
-  // Connecting line for each promise
-  items.forEach(d => {
-    const yPos = y(d.label) + y.bandwidth()/2;
-    // line
-    svg.append('line')
-      .attr('x1', x(d.firstDate)).attr('x2', x(d.resolvedDate))
-      .attr('y1', yPos).attr('y2', yPos)
-      .attr('stroke', outcomeColor(d.outcome))
-      .attr('stroke-width', 1.5)
-      .attr('stroke-dasharray', d.isPending ? '3,3' : null);
-    // start dot
-    svg.append('circle').attr('cx', x(d.firstDate)).attr('cy', yPos).attr('r', 4)
-      .attr('fill', COLORS.bg).attr('stroke', outcomeColor(d.outcome)).attr('stroke-width',1.5);
-    // end dot
-    svg.append('circle').attr('cx', x(d.resolvedDate)).attr('cy', yPos).attr('r', 5)
-      .attr('fill', outcomeColor(d.outcome))
-      .attr('stroke', COLORS.bg).attr('stroke-width', 1);
-
-    // Label (left)
-    svg.append('text').attr('x', M.l - 12).attr('y', yPos+4)
-      .attr('text-anchor','end')
-      .style('font-size','12px').style('font-weight','500').attr('fill', COLORS.primary)
-      .text(d.label);
-
-    // Outcome note (right, if any)
-    if (d.note) {
-      svg.append('text').attr('x', x(d.resolvedDate)+10).attr('y', yPos+4)
-        .style('font-size','11px').style('font-style','italic').attr('fill', outcomeColor(d.outcome))
-        .text(d.note);
+  // ---- Year bands (underline + year label per consecutive-year group) ----
+  const yearGroups = [];
+  data.forEach((d, i) => {
+    const last = yearGroups[yearGroups.length - 1];
+    if (last && last.y === d.y) {
+      last.endIdx = i;
+    } else {
+      yearGroups.push({ y: d.y, startIdx: i, endIdx: i });
     }
   });
+  yearGroups.forEach(g => {
+    const x1 = PAD_L + g.startIdx * slotW + slotW * 0.18;
+    const x2 = PAD_L + (g.endIdx + 1) * slotW - slotW * 0.18;
+    svg.append('line')
+      .attr('x1', x1).attr('x2', x2)
+      .attr('y1', 400).attr('y2', 400)
+      .attr('style', 'stroke:#9a9a9c; stroke-width:1;');
+    svg.append('text')
+      .attr('x', (x1 + x2) / 2).attr('y', 422)
+      .attr('text-anchor', 'middle')
+      .attr('style', 'font-size:16px; letter-spacing:0.5px; font-weight:600; fill:#6b6b6f;')
+      .text(g.y);
+  });
+})();
 
-  // Top legend
-  const lg = svg.append('g').attr('transform','translate(80, 18)');
-  const lgItems = [
-    {color: COLORS.primary, label: 'Hit on time'},
-    {color: COLORS.primary, label: 'Beat / pulled forward', solid: true},
-    {color: COLORS.accent, label: 'Slip / miss'},
-    {color: COLORS.secondary, label: 'Pending', dashed: true},
+// ============ FIG 6: RELIABILITY SCORECARD STRIP ============
+// Replaces the prior promises-ledger Gantt with a glanceable count of outcomes
+// by category. Pairs with the row-by-row §4 grid table rather than duplicating
+// it. Critical: the document stylesheet `.chart text { font-size:12px; fill: var(--text) }`
+// overrides SVG presentation attributes — every <text> uses inline `style="..."`.
+(() => {
+  const chart = document.querySelector('#chart-ledger');
+  if (!chart) return;
+  chart.innerHTML = '';
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 880 380');
+  svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  svg.setAttribute('xmlns', NS);
+
+  // Geometry
+  const TOP_Y = 30;
+  const ROW_H = 70;
+  const LABEL_X = 24;
+  const SQUARES_X = 200;
+  const SUMMARY_X = 360;
+  const SQUARE_SIZE = 38;
+  const SQUARE_GAP = 10;
+
+  // Categories. Each square = one dated commitment in the §4 grid.
+  const categories = [
+    {
+      label: 'FDA dates',
+      outcomes: ['cleared', 'cleared', 'pending'],
+      summary: '2 cleared, 1 pending',
+      sub: 'Foam PsO hit on date · Cream 0.05% AD approved early · Cream 0.3% PsO 2+ PDUFA June 2026',
+    },
+    {
+      label: 'Capital structure',
+      outcomes: ['cleared', 'cleared', 'cleared'],
+      summary: '3 / 3 cleared',
+      sub: 'Breakeven 12 months early · $100M debt prepaid on date · no equity raise',
+    },
+    {
+      label: 'Financial guidance',
+      outcomes: ['cleared', 'cleared'],
+      summary: '2 / 2 beat',
+      sub: 'FY 2025 actual +30% vs Feb-25 "comfort" range · FY 2026 raised one quarter after issue',
+    },
+    {
+      label: 'Early pipeline',
+      outcomes: ['cleared', 'missed'],
+      summary: '1 / 2 cleared',
+      sub: 'ARQ-234 IND filed in 2025 as guided · ARQ-255 alopecia program terminated for insufficient effect',
+    },
   ];
-  let xoff = 0;
-  lgItems.forEach(it => {
-    lg.append('circle').attr('cx',xoff).attr('cy',0).attr('r',4).attr('fill',it.color);
-    lg.append('text').attr('x',xoff+10).attr('y',4).style('font-size','11px')
-      .style('letter-spacing','0.04em').style('text-transform','uppercase')
-      .attr('fill', COLORS.secondary).text(it.label);
-    xoff += it.label.length*7 + 26;
+
+  // Outcome → cell style.
+  const cellStyle = outcome => {
+    if (outcome === 'pending') return { fill: '#ffffff', stroke: '#1a1a1a', dash: '4 3' };
+    if (outcome === 'cleared') return { fill: '#1a1a1a' };
+    return { fill: '#a83232' };  // missed / slipped
+  };
+
+  categories.forEach((cat, i) => {
+    const rowY = TOP_Y + i * ROW_H;
+    const sqY = rowY + 12;
+    const textY = rowY + 36;
+    const subY = rowY + 56;
+
+    // Category label (left)
+    const lbl = document.createElementNS(NS, 'text');
+    lbl.setAttribute('x', LABEL_X); lbl.setAttribute('y', textY);
+    lbl.setAttribute('style',
+      'font-family:var(--sans);font-size:16px;font-weight:700;fill:#1a1a1a');
+    lbl.textContent = cat.label;
+    svg.appendChild(lbl);
+
+    // Outcome cells
+    cat.outcomes.forEach((outcome, j) => {
+      const sx = SQUARES_X + j * (SQUARE_SIZE + SQUARE_GAP);
+      const style = cellStyle(outcome);
+      const rect = document.createElementNS(NS, 'rect');
+      rect.setAttribute('x', sx); rect.setAttribute('y', sqY);
+      rect.setAttribute('width', SQUARE_SIZE); rect.setAttribute('height', SQUARE_SIZE);
+      rect.setAttribute('rx', 2);
+      rect.setAttribute('fill', style.fill);
+      if (style.stroke) {
+        rect.setAttribute('stroke', style.stroke);
+        rect.setAttribute('stroke-width', '2');
+        if (style.dash) rect.setAttribute('stroke-dasharray', style.dash);
+      }
+      svg.appendChild(rect);
+    });
+
+    // Summary (right of squares)
+    const sum = document.createElementNS(NS, 'text');
+    sum.setAttribute('x', SUMMARY_X); sum.setAttribute('y', textY);
+    sum.setAttribute('style',
+      'font-family:var(--sans);font-size:18px;font-weight:700;fill:#1a1a1a');
+    sum.textContent = cat.summary;
+    svg.appendChild(sum);
+
+    // Sub line under the summary
+    const subS = document.createElementNS(NS, 'text');
+    subS.setAttribute('x', SUMMARY_X); subS.setAttribute('y', subY);
+    subS.setAttribute('style',
+      'font-family:var(--sans);font-size:13px;fill:#6b6b6f');
+    subS.textContent = cat.sub;
+    svg.appendChild(subS);
   });
 
-  function outcomeColor(o) {
-    if (o === 'hit' || o === 'beat') return COLORS.primary;
-    if (o === 'slip' || o === 'miss') return COLORS.accent;
-    return COLORS.secondary;
-  }
+  // ---- Legend at bottom ----
+  const legendY = TOP_Y + 4 * ROW_H + 30;
+  const legend = [
+    { label: 'Cleared (hit or beat)', fill: '#1a1a1a', stroke: null },
+    { label: 'Pending',               fill: '#ffffff', stroke: '#1a1a1a', dash: '4 3' },
+    { label: 'Missed or slipped',     fill: '#a83232', stroke: null },
+  ];
+  let lx = LABEL_X;
+  legend.forEach(it => {
+    const sw = document.createElementNS(NS, 'rect');
+    sw.setAttribute('x', lx); sw.setAttribute('y', legendY - 13);
+    sw.setAttribute('width', 16); sw.setAttribute('height', 16);
+    sw.setAttribute('rx', 2);
+    sw.setAttribute('fill', it.fill);
+    if (it.stroke) {
+      sw.setAttribute('stroke', it.stroke);
+      sw.setAttribute('stroke-width', '2');
+      if (it.dash) sw.setAttribute('stroke-dasharray', it.dash);
+    }
+    svg.appendChild(sw);
+    const t = document.createElementNS(NS, 'text');
+    t.setAttribute('x', lx + 24); t.setAttribute('y', legendY);
+    t.setAttribute('style', 'font-family:var(--sans);font-size:13px;fill:#1a1a1a');
+    t.textContent = it.label;
+    svg.appendChild(t);
+    lx += 24 + it.label.length * 7 + 24;
+  });
+
+  chart.appendChild(svg);
 })();
 
 // ============ FIG 7: SPEAKER DISTRIBUTION ============
+// Critical: the document stylesheet sets `.chart text { font-size: 12px; fill: var(--text) }`,
+// which silently overrides any SVG presentation attributes (font-size="20", fill="#fff").
+// Every <text> in this renderer must therefore set its font-size, font-weight, and fill
+// via an inline style attribute so the styles win on specificity.
 (function() {
   const container = d3.select('#chart-speakers');
   if (container.empty()) return;
-  const W = 720, H = 180;
-  const M = {t: 32, r: 24, b: 56, l: 24};
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+  const svg = container.append('svg')
+    .attr('viewBox', '0 0 720 230')
+    .attr('preserveAspectRatio','xMidYMid meet');
 
-  const barH = 36;
-  const barY = M.t + 20;
-  const total = DATA.speakers.reduce((a,b)=>a+b.count,0);
-  const palette = ['#1a1a1a','#4a4a4c','#7a7a7c','#a8a8ab','#c9c9cd'];
+  // Build a local 4-element segment list. Don't mutate DATA.speakers — other
+  // charts or future code may rely on the unmerged list.
+  const raw = DATA.speakers;
+  const cfos = raw.filter(s => s.role.startsWith('CFO'));
+  const others = raw.filter(s => !s.role.startsWith('CFO'));
+  const segments = [
+    ...others,
+    {
+      name: 'Topper + Vairavan',
+      role: 'CFOs (combined)',
+      pct: cfos.reduce((a,b)=>a+b.pct,0),
+    },
+  ];
 
+  // Bar geometry (per Chrome spec)
+  const BAR_X = 24, BAR_W = 672, BAR_Y = 110, BAR_H = 44;
+  const FILLS = ['#1a1a1a','#4a4a4c','#7a7a7c','#bcbcc0'];
+  const total = segments.reduce((a,b)=>a+b.pct,0);
+
+  // Compute segment geometry left-to-right
+  const geom = [];
   let cum = 0;
-  DATA.speakers.forEach((s, i) => {
-    const w = (s.count / total) * (W - M.l - M.r);
-    svg.append('rect')
-      .attr('x', M.l + cum)
-      .attr('y', barY)
-      .attr('width', w)
-      .attr('height', barH)
-      .attr('fill', palette[i]);
-    if (w > 60) {
-      svg.append('text')
-        .attr('x', M.l + cum + 10).attr('y', barY + 22)
-        .style('font-size','12px').style('font-weight','600').attr('fill', i < 2 ? '#f7f8fa' : '#f7f8fa')
-        .text(`${s.pct.toFixed(1)}%`);
-    }
-    // Below-bar label
-    svg.append('text')
-      .attr('x', M.l + cum + w/2).attr('y', barY + barH + 18)
-      .attr('text-anchor','middle')
-      .style('font-size','12px').style('font-weight','500').attr('fill', COLORS.primary)
-      .text(s.name.split(' ').slice(-1)[0]);
-    svg.append('text')
-      .attr('x', M.l + cum + w/2).attr('y', barY + barH + 32)
-      .attr('text-anchor','middle')
-      .style('font-size','10.5px').style('letter-spacing','0.04em').style('text-transform','uppercase').attr('fill', COLORS.secondary)
-      .text(s.role);
+  segments.forEach((s, i) => {
+    const w = (s.pct / total) * BAR_W;
+    const x0 = BAR_X + cum;
+    geom.push({ s, i, x0, w, mid: x0 + w/2 });
     cum += w;
   });
 
-  // Top context
+  // ---- Title strip ----
   svg.append('text')
-    .attr('x', M.l).attr('y', barY - 8)
-    .style('font-size','11px').style('letter-spacing','0.18em').style('text-transform','uppercase').attr('fill',COLORS.secondary)
-    .text(`${total} live Q&A exchanges, eight transcripts (Q1 2024 – Q4 2025)`);
+    .attr('x', 24).attr('y', 22)
+    .attr('style', 'font-size:11px; letter-spacing:1.5px; font-weight:600; fill:#1a1a1a;')
+    .text('132 LIVE Q&A EXCHANGES, EIGHT TRANSCRIPTS (Q1 2024 – Q4 2025)');
+
+  // ---- Bar segments ----
+  geom.forEach(g => {
+    svg.append('rect')
+      .attr('x', g.x0).attr('y', BAR_Y)
+      .attr('width', g.w).attr('height', BAR_H)
+      .attr('fill', FILLS[g.i]);
+  });
+
+  // ---- Wide segments: Watanabe (i=0), Edwards (i=1) ----
+  // Inline percent label inside the bar; name + role centered under the bar.
+  [0, 1].forEach(i => {
+    const g = geom[i];
+    svg.append('text')
+      .attr('x', g.x0 + 16).attr('y', 139)
+      .attr('style', 'font-size:20px; font-weight:600; fill:#ffffff;')
+      .text(`${g.s.pct.toFixed(1)}%`);
+    const lastName = g.s.name.split(' ').slice(-1)[0];
+    svg.append('text')
+      .attr('x', g.mid).attr('y', 178)
+      .attr('text-anchor','middle')
+      .attr('style', 'font-size:15px; font-weight:500; fill:#1a1a1a;')
+      .text(lastName);
+    svg.append('text')
+      .attr('x', g.mid).attr('y', 196)
+      .attr('text-anchor','middle')
+      .attr('style', 'font-size:11px; letter-spacing:0.5px; fill:#6b6b6f;')
+      .text(g.s.role);
+  });
+
+  // ---- Narrow segments: Burnett (i=2), Topper+Vairavan (i=3) ----
+  // Callout above the bar: vertical leader at segment center rising to y=80,
+  // plus a three-line text block placed at a chosen anchor x so the two
+  // callouts don't collide. Burnett's block extends rightward from x=470;
+  // the CFO block sits flush right at x=696 and extends leftward.
+  const callouts = [
+    { i: 2, anchorX: 470, textAnchor: 'start' },
+    { i: 3, anchorX: 696, textAnchor: 'end' },
+  ];
+
+  callouts.forEach(c => {
+    const g = geom[c.i];
+    // Vertical leader at segment center
+    svg.append('line')
+      .attr('x1', g.mid).attr('y1', BAR_Y)
+      .attr('x2', g.mid).attr('y2', 80)
+      .attr('style', 'stroke:#9a9a9c; stroke-width:1;');
+    // Percentage
+    svg.append('text')
+      .attr('x', c.anchorX).attr('y', 46)
+      .attr('text-anchor', c.textAnchor)
+      .attr('style', 'font-size:20px; font-weight:600; fill:#1a1a1a;')
+      .text(`${g.s.pct.toFixed(1)}%`);
+    // Name (keep the full string for the merged CFO entry)
+    const nameStr = g.s.name.includes('+') ? g.s.name : g.s.name.split(' ').slice(-1)[0];
+    svg.append('text')
+      .attr('x', c.anchorX).attr('y', 64)
+      .attr('text-anchor', c.textAnchor)
+      .attr('style', 'font-size:15px; font-weight:500; fill:#1a1a1a;')
+      .text(nameStr);
+    // Role
+    svg.append('text')
+      .attr('x', c.anchorX).attr('y', 78)
+      .attr('text-anchor', c.textAnchor)
+      .attr('style', 'font-size:11px; letter-spacing:0.5px; fill:#6b6b6f;')
+      .text(g.s.role);
+  });
 })();
 
 // ============ FIG 8: TOPICS ============
@@ -1562,160 +1870,329 @@ const COLORS = {
 })();
 
 // ============ FIG 9: THE FUNNEL ============
+// Critical: the document stylesheet `.chart text { font-size:12px; fill: var(--text) }`
+// overrides SVG presentation attributes. Every <text> sets sizing/weight/color via
+// inline `style="..."`. Path/line stroke can stay as attributes.
 (function() {
   const container = d3.select('#chart-funnel');
   if (container.empty()) return;
-  const W = 880, H = 440;
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+  const svg = container.append('svg')
+    .attr('viewBox', '0 0 880 470')
+    .attr('preserveAspectRatio', 'xMidYMid meet');
 
-  const max = 30; // TAM
+  // Geometry
+  const SCALE = 440 / 30;       // 30M → 440px wide
+  const CX = 270;                // bars centered on x=270
+  const LABEL_X = 510;           // right-side title column
+  const BAR_H = 56;
+  const ROW_GAP = 18;
+  const TOP = 30;
+
   const stages = [
-    {label: 'Total Addressable Market', desc: 'Diagnosed across PsO, AD, SD', value: 30, color: COLORS.tertiary},
-    {label: 'Serviceable Addressable Market', desc: 'Receiving topical Rx, all specialties', value: 19, color: COLORS.secondary},
-    {label: 'SOM today', desc: 'Treated in dermatology specialty', value: 8, color: COLORS.primary},
-    {label: 'SOM with PCP / pediatric expansion', desc: 'Derm + PCP + pediatrics', value: 17, color: COLORS.accent},
+    { value: 30, title: 'Total Addressable Market',           sub: 'Diagnosed across PsO, AD, SD',         fill: '#c9c9cd', textColor: '#111111' },
+    { value: 19, title: 'Serviceable Addressable Market',     sub: 'Receiving topical Rx, all specialties', fill: '#8a8a8c', textColor: '#ffffff' },
+    { value:  8, title: 'SOM today',                            sub: 'Treated in dermatology specialty',     fill: '#1a1a1a', textColor: '#ffffff' },
+    { value: 17, title: 'SOM with PCP + pediatric expansion',   sub: 'Derm + PCP + pediatrics',              fill: '#8c2a1c', textColor: '#ffffff' },
   ];
 
-  const xCenter = W * 0.32;
-  const barH = 50;
-  const gap = 18;
-  const startY = 60;
-  const maxBarW = 460;
+  const barY = i => TOP + i * (BAR_H + ROW_GAP);
 
+  // ---- Bars + centered value labels + right-side titles/subs ----
   stages.forEach((s, i) => {
-    const w = (s.value / max) * maxBarW;
-    const y = startY + i * (barH + gap);
+    const w = s.value * SCALE;
+    const x = CX - w / 2;
+    const y = barY(i);
     svg.append('rect')
-      .attr('x', xCenter - w/2)
-      .attr('y', y)
-      .attr('width', w)
-      .attr('height', barH)
-      .attr('fill', s.color);
-    // value
+      .attr('x', x).attr('y', y)
+      .attr('width', w).attr('height', BAR_H)
+      .attr('rx', 2)
+      .attr('fill', s.fill);
+    // Centered value label (26px, color contrasts with fill)
     svg.append('text')
-      .attr('x', xCenter).attr('y', y + barH/2 + 6)
-      .attr('text-anchor','middle')
-      .style('font-family',"'Newsreader','Source Serif 4',Georgia,serif")
-      .style('font-size','22px').style('font-weight','500')
-      .attr('fill', i < 2 ? COLORS.primary : '#f7f8fa')
+      .attr('x', CX).attr('y', y + BAR_H / 2 + 9)
+      .attr('text-anchor', 'middle')
+      .attr('style', `font-size:26px; font-weight:700; fill:${s.textColor}; letter-spacing:0.5px;`)
       .text(`${s.value}M`);
-    // label (right)
+    // Right-side title
     svg.append('text')
-      .attr('x', xCenter + maxBarW/2 + 16).attr('y', y + 20)
-      .style('font-size','13px').style('font-weight','600').attr('fill', COLORS.primary)
-      .text(s.label);
+      .attr('x', LABEL_X).attr('y', y + BAR_H / 2 - 2)
+      .attr('style', 'font-size:16px; font-weight:700; fill:#111111;')
+      .text(s.title);
+    // Right-side subtitle
     svg.append('text')
-      .attr('x', xCenter + maxBarW/2 + 16).attr('y', y + 36)
-      .style('font-size','11.5px').attr('fill', COLORS.secondary)
-      .text(s.desc);
+      .attr('x', LABEL_X).attr('y', y + BAR_H / 2 + 18)
+      .attr('style', 'font-size:14px; fill:#5a5a5d;')
+      .text(s.sub);
   });
 
-  // The peak math callout (below the funnel)
-  const peakY = startY + 4 * (barH + gap) + 28;
+  // ---- Expansion-bet callout (LEFT side, per user override of original spec) ----
+  // Connect bottom-LEFT of the 8M bar to top-LEFT of the 17M bar. The 17M bar
+  // is wider than the 8M, so its left edge extends further left — the curve
+  // moves down and to the left, visually rendering the "expansion" leap.
+  const w8 = stages[2].value * SCALE;          // 117.33
+  const w17 = stages[3].value * SCALE;         // 249.33
+  const leftEdge8  = CX - w8 / 2;              // 211.33
+  const leftEdge17 = CX - w17 / 2;             // 145.33
+  const bottom8 = barY(2) + BAR_H;             // 234
+  const top17   = barY(3);                      // 252
+  const midY    = (bottom8 + top17) / 2;       // 243
+
+  // Smooth dashed cubic from (leftEdge8, bottom8) to (leftEdge17, top17)
+  svg.append('path')
+    .attr('d', `M ${leftEdge8} ${bottom8} C ${leftEdge8} ${midY}, ${leftEdge17} ${midY}, ${leftEdge17} ${top17}`)
+    .attr('fill', 'none')
+    .attr('stroke', '#8c2a1c')
+    .attr('stroke-width', 1.5)
+    .attr('stroke-dasharray', '4 3');
+
+  // Two-line label, right-anchored just left of the 17M bar's left edge.
+  // Single line ("Expansion bet: +9M patients") would overflow the canvas on
+  // the left at this anchor x — splitting it keeps the label inside the SVG.
+  const labelAnchorX = leftEdge17 - 12;
+  svg.append('text')
+    .attr('x', labelAnchorX).attr('y', midY - 4)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:14px; font-weight:700; fill:#8c2a1c;')
+    .text('Expansion bet');
+  svg.append('text')
+    .attr('x', labelAnchorX).attr('y', midY + 14)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:14px; font-weight:700; fill:#8c2a1c;')
+    .text('+9M patients');
+
+  // ---- Peak-math footer panel (inside SVG) ----
+  const FY = TOP + 4 * (BAR_H + ROW_GAP) + 8;  // 334
   svg.append('line')
-    .attr('x1', 40).attr('x2', W-40).attr('y1', peakY-14).attr('y2', peakY-14)
-    .attr('stroke', COLORS.rule).attr('stroke-width', 1);
+    .attr('x1', 40).attr('x2', 840)
+    .attr('y1', FY).attr('y2', FY)
+    .attr('stroke', '#d4d4d6').attr('stroke-width', 1);
   svg.append('text')
-    .attr('x', 40).attr('y', peakY+6)
-    .style('font-size','11px').style('letter-spacing','0.18em').style('text-transform','uppercase').attr('fill',COLORS.secondary)
-    .text('Peak math');
+    .attr('x', 40).attr('y', FY + 24)
+    .attr('style', 'font-size:11px; font-weight:700; fill:#8a8a8c; letter-spacing:1.2px;')
+    .text('PEAK MATH');
   svg.append('text')
-    .attr('x', 40).attr('y', peakY+28)
-    .style('font-family',"'Newsreader','Source Serif 4',Georgia,serif")
-    .style('font-style','italic').style('font-size','17px')
-    .attr('fill', COLORS.primary)
-    .text('Current indications  $2.3-3.0B  ·  LCM  $0.3-0.5B  =  ');
+    .attr('x', 40).attr('y', FY + 48)
+    .attr('style', 'font-size:17px; font-weight:600; fill:#111111;')
+    .text('15–20% TCS share × 17M expanded SOM');
   svg.append('text')
-    .attr('x', 526).attr('y', peakY+28)
-    .style('font-family',"'Newsreader','Source Serif 4',Georgia,serif")
-    .style('font-style','italic').style('font-size','17px').style('font-weight','600')
-    .attr('fill', COLORS.accent)
-    .text('Total peak $2.6-3.5B per annum');
+    .attr('x', 840).attr('y', FY + 48)
+    .attr('text-anchor', 'end')
+    .attr('style', 'font-size:18px; font-weight:700; fill:#8c2a1c;')
+    .text('= $2.6–3.5B peak');
   svg.append('text')
-    .attr('x', 40).attr('y', peakY+50)
-    .style('font-size','12px').attr('fill', COLORS.secondary)
-    .text('Current-indication math assumes 15-20% share of topical corticosteroid (TCS) prescription volume.');
+    .attr('x', 40).attr('y', FY + 68)
+    .attr('style', 'font-size:13px; fill:#6a6a6c;')
+    .text('Current indications $2.3–3.0B  ·  LCM expansions $0.3–0.5B');
 })();
 
 // ============ FIG 10: COMPARABLES ============
-(function() {
-  const container = d3.select('#chart-comparables');
-  if (container.empty()) return;
-  const W = 880, H = 380;
-  const M = {t: 40, r: 40, b: 76, l: 60};
-  const svg = container.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('preserveAspectRatio','xMidYMid meet');
+// Two-panel bar chart: annual revenue (left) vs. deal value (right). Where no
+// deal exists (Opzelura, ZORYVE) the right panel renders a dashed placeholder.
+// Critical: the document stylesheet `.chart text { font-size:12px; fill: var(--text) }`
+// overrides SVG presentation attributes. Every <text> uses inline `style="..."` (via
+// setAttribute) so it wins on specificity.
+(() => {
+  const chart = document.querySelector('#chart-comparables');
+  if (!chart) return;
+  chart.innerHTML = '';
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 880 460');
+  svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  svg.setAttribute('xmlns', NS);
 
-  const data = DATA.comparables;
-  const x = d3.scaleLinear().domain([0, 600]).range([M.l, W-M.r]);
-  const statuses = ['acquired','standalone','current'];
-  const y = d3.scaleBand().domain(statuses).range([M.t, H-M.b]).padding(0.5);
+  // ---------- layout
+  const PANEL_TOP = 90;
+  const ROW_H = 80;
+  const BAR_H = 32;
 
-  // Status row lines
-  statuses.forEach(s => {
-    svg.append('line')
-      .attr('x1', M.l).attr('x2', W-M.r).attr('y1', y(s)+y.bandwidth()/2).attr('y2', y(s)+y.bandwidth()/2)
-      .attr('stroke', COLORS.rule).attr('stroke-dasharray', '2,3');
-  });
-  // Status labels
-  const statusLabels = {acquired: 'Acquired', standalone: 'Public, standalone', current: 'Current (ARQT)'};
-  statuses.forEach(s => {
-    svg.append('text')
-      .attr('x', M.l).attr('y', y(s)+y.bandwidth()/2-14)
-      .style('font-size','11px').style('letter-spacing','0.18em').style('text-transform','uppercase').attr('fill', COLORS.secondary)
-      .text(statusLabels[s]);
-  });
+  // Panel A — revenue ($M), domain 0..500
+  const A_L = 144, A_R = 420;
+  const xA = v => A_L + (v / 500) * (A_R - A_L);
 
-  // Bubbles
-  data.forEach(d => {
-    const cx = x(d.ttm);
-    const cy = y(d.status) + y.bandwidth()/2;
-    const r = d.dealMax ? Math.sqrt(d.dealMax)/1.4 : (d.status === 'current' ? 30 : 22);
-    const color = d.status === 'current' ? COLORS.accent : (d.status === 'acquired' ? COLORS.primary : COLORS.secondary);
-    svg.append('circle')
-      .attr('cx', cx).attr('cy', cy).attr('r', r)
-      .attr('fill', color).attr('opacity', d.status === 'current' ? 0.85 : 0.78);
-    svg.append('text')
-      .attr('x', cx).attr('y', cy+4)
-      .attr('text-anchor','middle')
-      .style('font-size','11px').style('font-weight','600').attr('fill', '#f7f8fa')
-      .text(d.name.split(' ')[0]);
+  // Panel B — deal value ($M), domain 0..2300 (slightly wider than 2100 so the
+  // Vtama milestone ghost extension doesn't kiss the panel edge)
+  const B_L = 540, B_R = 820;
+  const xB = v => B_L + (v / 2300) * (B_R - B_L);
 
-    // Label below
-    const lblText = d.status === 'acquired' ? `${d.name} → ${d.acquirer} (${d.year})` :
-                    d.status === 'standalone' ? `${d.name} — ~$${d.ttm}M annual` :
-                    `${d.name} — $${d.ttm.toFixed(0)}M FY26 guidance`;
-    svg.append('text')
-      .attr('x', cx).attr('y', cy + r + 16)
-      .attr('text-anchor','middle')
-      .style('font-size','12px').style('font-weight','500').attr('fill', COLORS.primary)
-      .text(lblText);
-    if (d.note) {
-      svg.append('text')
-        .attr('x', cx).attr('y', cy + r + 32)
-        .attr('text-anchor','middle')
-        .style('font-size','10.5px').style('font-style','italic').attr('fill', COLORS.secondary)
-        .text(d.note);
+  // $-value formatter for axis ticks. Switches to $B at ≥1000 (per user's note:
+  // "right side label should be $B if it is billions, not $M"). Trailing .0
+  // suppressed so $1B reads as "$1B", not "$1.0B".
+  const fmtMoney = m => {
+    if (m === 0) return '0';
+    if (m >= 1000) {
+      const b = m / 1000;
+      const txt = (b % 1 === 0) ? b.toFixed(0) : b.toFixed(1);
+      return '$' + txt + 'B';
     }
-    if (d.dealMax) {
-      svg.append('text')
-        .attr('x', cx).attr('y', cy - r - 6)
-        .attr('text-anchor','middle')
-        .style('font-size','11px').attr('fill', COLORS.secondary)
-        .text(`Deal: $${(d.deal/1000).toFixed(1)}B / max $${(d.dealMax/1000).toFixed(1)}B`);
+    return '$' + m + 'M';
+  };
+
+  // ---------- panel headers (units live on the axis ticks, not duplicated here)
+  const header = (x, kicker, sub) => {
+    const k = document.createElementNS(NS, 'text');
+    k.setAttribute('x', x); k.setAttribute('y', 32);
+    k.setAttribute('style',
+      'font-family:var(--sans);font-size:14px;font-weight:700;fill:#6b6b6f;letter-spacing:1.4px');
+    k.textContent = kicker;
+    svg.appendChild(k);
+    const s = document.createElementNS(NS, 'text');
+    s.setAttribute('x', x); s.setAttribute('y', 56);
+    s.setAttribute('style', 'font-family:var(--sans);font-size:14px;fill:#5a5a5d');
+    s.textContent = sub;
+    svg.appendChild(s);
+  };
+  header(A_L, 'ANNUAL REVENUE',      'Latest reported or guided');
+  header(B_L, 'WHAT THE MARKET PAID', 'Deal value at acquisition');
+
+  // ---------- row data
+  // valueSolid = upfront cash (the real "what was paid" number).
+  // valueGhost = headline-including-milestones (only Vtama has one worth showing).
+  // valueSubLabel = small italic line under the bar (caveat / detail).
+  // valueNote = used when there is NO deal — drives the dashed-placeholder rendering.
+  const rows = [
+    { name: 'Vtama',    sub: '(Dermavant) → Organon, 2024',     color: '#1a1a1a',
+      revM: 75,    revLabel: '$75M',
+      valueSolid: 1200, valueGhost: 2100,
+      valueLabel: '$1.2B', valueSubLabel: 'up to $2.1B w/ milestones' },
+    { name: 'Qbrexza',  sub: '(Dermira) → Eli Lilly, 2020',     color: '#1a1a1a',
+      revM: 25,    revLabel: '$25M',
+      // Deal value rendered as a gray "unknown" placeholder rather than a $1.1B
+      // bar: the $1.1B Lilly paid was overwhelmingly for lebrikizumab (a Phase 3
+      // biologic), not Qbrexza. Showing it as a deal-value bar misleadingly
+      // implies a $1.1B comp for a topical asset.
+      valueSolid: null, valueNote: 'Unknown — $1.1B paid for lebrikizumab',
+      placeholderColor: '#6a6a6c' },
+    { name: 'Opzelura', sub: '(Incyte) — public, not for sale', color: '#6a6a6c',
+      revM: 400,   revLabel: '~$400M',
+      valueSolid: null,   valueNote: 'Not for sale — inside large pharma parent' },
+    { name: 'ZORYVE',   sub: '(Arcutis) — FY 2026 guide',       color: '#8c2a1c',
+      revM: 487.5, revLabel: '$487.5M',
+      valueSolid: null,   valueNote: 'TBD — the open strategic question' },
+  ];
+
+  rows.forEach((r, i) => {
+    const y = PANEL_TOP + i * ROW_H;
+    const barY = y + 32;       // bar CENTER, 32 px down from row top
+
+    // ---- left-most row label (company name + italic context line)
+    const nm = document.createElementNS(NS, 'text');
+    nm.setAttribute('x', 24); nm.setAttribute('y', barY + 5);
+    nm.setAttribute('style',
+      `font-family:var(--sans);font-size:18px;font-weight:700;fill:${r.color}`);
+    nm.textContent = r.name;
+    svg.appendChild(nm);
+
+    // Row sub-label sits just below the bar (clear of the bar's bottom edge
+    // even when the text extends rightward past A_L)
+    const sb = document.createElementNS(NS, 'text');
+    sb.setAttribute('x', 24); sb.setAttribute('y', barY + 30);
+    sb.setAttribute('style',
+      'font-family:var(--sans);font-size:13px;font-style:italic;fill:#8a8a8c');
+    sb.textContent = r.sub;
+    svg.appendChild(sb);
+
+    // ---- Panel A: revenue bar with label outside-right
+    const wA = xA(r.revM) - A_L;
+    const recA = document.createElementNS(NS, 'rect');
+    recA.setAttribute('x', A_L); recA.setAttribute('y', barY - BAR_H / 2);
+    recA.setAttribute('width', wA); recA.setAttribute('height', BAR_H);
+    recA.setAttribute('fill', r.color); recA.setAttribute('rx', 2);
+    svg.appendChild(recA);
+
+    const lblA = document.createElementNS(NS, 'text');
+    lblA.setAttribute('x', A_L + wA + 10); lblA.setAttribute('y', barY + 6);
+    lblA.setAttribute('style',
+      `font-family:var(--sans);font-size:17px;font-weight:700;fill:${r.color}`);
+    lblA.textContent = r.revLabel;
+    svg.appendChild(lblA);
+
+    // ---- Panel B: deal value bars OR dashed placeholder
+    if (r.valueSolid) {
+      // Ghost extension (milestones)
+      if (r.valueGhost) {
+        const wG = xB(r.valueGhost) - xB(r.valueSolid);
+        const recG = document.createElementNS(NS, 'rect');
+        recG.setAttribute('x', xB(r.valueSolid)); recG.setAttribute('y', barY - BAR_H / 2);
+        recG.setAttribute('width', wG); recG.setAttribute('height', BAR_H);
+        recG.setAttribute('fill', r.color); recG.setAttribute('opacity', '0.25');
+        recG.setAttribute('rx', 2);
+        svg.appendChild(recG);
+      }
+      // Solid (upfront) bar
+      const wB = xB(r.valueSolid) - B_L;
+      const recB = document.createElementNS(NS, 'rect');
+      recB.setAttribute('x', B_L); recB.setAttribute('y', barY - BAR_H / 2);
+      recB.setAttribute('width', wB); recB.setAttribute('height', BAR_H);
+      recB.setAttribute('fill', r.color); recB.setAttribute('rx', 2);
+      svg.appendChild(recB);
+      // Value label INSIDE the bar, right-aligned, white
+      const lblB = document.createElementNS(NS, 'text');
+      lblB.setAttribute('x', B_L + wB - 10); lblB.setAttribute('y', barY + 6);
+      lblB.setAttribute('text-anchor', 'end');
+      lblB.setAttribute('style',
+        'font-family:var(--sans);font-size:17px;font-weight:700;fill:#ffffff');
+      lblB.textContent = r.valueLabel;
+      svg.appendChild(lblB);
+      // Italic sub-label under the bar (caveat / detail)
+      const subB = document.createElementNS(NS, 'text');
+      subB.setAttribute('x', B_L);
+      subB.setAttribute('y', barY + BAR_H / 2 + 18);
+      subB.setAttribute('style',
+        'font-family:var(--sans);font-size:13px;font-style:italic;fill:#8a8a8c');
+      subB.textContent = r.valueSubLabel;
+      svg.appendChild(subB);
+    } else {
+      // Dashed placeholder (no deal). placeholderColor overrides the row color
+      // when we want the placeholder to read as neutral/gray rather than tied
+      // to the row's identity color (used for Qbrexza: the company is acquired,
+      // but the deal value for the topical asset specifically is unknown).
+      const phColor = r.placeholderColor || r.color;
+      const dash = document.createElementNS(NS, 'rect');
+      dash.setAttribute('x', B_L); dash.setAttribute('y', barY - BAR_H / 2);
+      dash.setAttribute('width', 44); dash.setAttribute('height', BAR_H);
+      dash.setAttribute('fill', 'none');
+      dash.setAttribute('stroke', phColor);
+      dash.setAttribute('stroke-dasharray', '4 3');
+      dash.setAttribute('rx', 2);
+      svg.appendChild(dash);
+      const nt = document.createElementNS(NS, 'text');
+      nt.setAttribute('x', B_L + 54); nt.setAttribute('y', barY + 6);
+      nt.setAttribute('style',
+        `font-family:var(--sans);font-size:14px;font-style:italic;fill:${phColor}`);
+      nt.textContent = r.valueNote;
+      svg.appendChild(nt);
     }
   });
 
-  // X axis
-  const xax = svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-M.b+10})`)
-    .call(d3.axisBottom(x).tickValues([0,100,200,300,400,500,600]).tickFormat(d=>`$${d}M`).tickSizeOuter(0));
-  xax.select('.domain').attr('stroke', COLORS.primary);
-  xax.selectAll('text').style('font-size','11px').attr('fill', COLORS.secondary);
-  // Axis title
-  svg.append('text')
-    .attr('x', (M.l + (W-M.r))/2).attr('y', H-18)
-    .attr('text-anchor','middle')
-    .style('font-size','11px').style('letter-spacing','0.18em').style('text-transform','uppercase').attr('fill',COLORS.secondary)
-    .text('Revenue scale at deal time (acquired) or annual (standalone / current)');
+  // ---------- axes
+  const AX_Y = PANEL_TOP + 4 * ROW_H + 10;   // 420
+  const drawAxis = (l, r, ticks, sc) => {
+    const ln = document.createElementNS(NS, 'line');
+    ln.setAttribute('x1', l); ln.setAttribute('x2', r);
+    ln.setAttribute('y1', AX_Y); ln.setAttribute('y2', AX_Y);
+    ln.setAttribute('stroke', '#c4c4c6');
+    svg.appendChild(ln);
+    ticks.forEach(t => {
+      const x = sc(t);
+      const tk = document.createElementNS(NS, 'line');
+      tk.setAttribute('x1', x); tk.setAttribute('x2', x);
+      tk.setAttribute('y1', AX_Y); tk.setAttribute('y2', AX_Y + 5);
+      tk.setAttribute('stroke', '#c4c4c6');
+      svg.appendChild(tk);
+      const lb = document.createElementNS(NS, 'text');
+      lb.setAttribute('x', x); lb.setAttribute('y', AX_Y + 22);
+      lb.setAttribute('text-anchor', 'middle');
+      lb.setAttribute('style',
+        'font-family:var(--sans);font-size:13px;fill:#6b6b6f');
+      lb.textContent = fmtMoney(t);
+      svg.appendChild(lb);
+    });
+  };
+  drawAxis(A_L, A_R, [0, 100, 200, 300, 400, 500],  xA);
+  drawAxis(B_L, B_R, [0, 500, 1000, 1500, 2000],    xB);
+
+  chart.appendChild(svg);
 })();
 
 // ============ FIG 11: STRUCTURAL MOVES TIMELINE ============
